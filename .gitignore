@@ -1,0 +1,15 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Runtime & Local State (kept outside Git)
+output/
+*.log
+*.tmp
+.env
+.env.*
+__pycache__/
+*.pyc
