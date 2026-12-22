@@ -88,6 +88,8 @@ class TestBiomedPipeline(unittest.TestCase):
         # Empty watchlist -> section omitted cleanly
         self.assertNotIn("## 值得持续关注", md)
         self.assertNotIn("值得持续关注", html_t)
+        self.assertEqual(html_t.count('src="/assets/js/analytics.js"'), 1)
+        self.assertIn("Cloudflare Web Analytics", html_t)
         self.assertEqual(publish.validate_biomed_artifacts(md, html_t, "2026-12-22"), 1)
 
     def test_tracking_ledger_records_and_formats_without_forcing_watchlist(self):
@@ -112,10 +114,16 @@ class TestBiomedPipeline(unittest.TestCase):
             subprocess.run(["git", "-C", str(repo), "config", "user.email", "test@example.com"], check=True)
             (repo / "index.html").write_text((REPO_ROOT / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
             (repo / "archive.html").write_text((REPO_ROOT / "archive.html").read_text(encoding="utf-8"), encoding="utf-8")
-            (repo / "latest.json").write_text(publish.build_latest_json(dt.date(2026, 12, 21)), encoding="utf-8")
+            (repo / "CNAME").write_text("biomed.junyanwang77.com\n", encoding="utf-8")
+            (repo / "assets" / "js").mkdir(parents=True)
+            (repo / "assets" / "js" / "analytics.js").write_text(
+                (REPO_ROOT / "assets" / "js" / "analytics.js").read_text(encoding="utf-8"), encoding="utf-8"
+            )
+            (repo / "latest.json").write_text(publish.build_latest_json(dt.date(2026, 12, 22)), encoding="utf-8")
             arch = repo / "archive" / "2026-12"
             arch.mkdir(parents=True)
             (arch / "daily-biomed-briefing-2026-12-21.md").write_text("old", encoding="utf-8")
+            (arch / "daily-biomed-briefing-2026-12-22.md").write_text("old22", encoding="utf-8")
             subprocess.run(["git", "-C", str(repo), "add", "-A"], check=True)
             subprocess.run(["git", "-C", str(repo), "commit", "-m", "init"], check=True, capture_output=True)
 
@@ -124,24 +132,28 @@ class TestBiomedPipeline(unittest.TestCase):
             draft_dir = Path(tmp) / "draft"
             draft_dir.mkdir()
 
-            # 1) Normal dry-run publish for next day 2026-12-22 succeeds with exact 7 files
-            d22 = dt.date(2026, 12, 22)
-            md = run_biomed.render_markdown(b, d22.isoformat(), "12月21日 08:50 — 12月22日 08:50（北京时间）")
-            html_t = run_biomed.render_mobile_html(b, d22.isoformat(), "12月21日 08:50 — 12月22日 08:50（北京时间）")
-            (draft_dir / "daily-biomed-briefing-2026-12-22.md").write_text(md, encoding="utf-8")
-            (draft_dir / "daily-biomed-briefing-2026-12-22-mobile.html").write_text(html_t, encoding="utf-8")
-            res = publish.publish_from_draft(repo, draft_dir, d22, base_ref="main", push=False)
+            # 1) Normal dry-run publish for next day 2026-12-23 succeeds with exact 7 files
+            d23 = dt.date(2026, 12, 23)
+            md = run_biomed.render_markdown(b, d23.isoformat(), "12月22日 08:50 — 12月23日 08:50（北京时间）")
+            html_t = run_biomed.render_mobile_html(b, d23.isoformat(), "12月22日 08:50 — 12月23日 08:50（北京时间）")
+            (draft_dir / "daily-biomed-briefing-2026-12-23.md").write_text(md, encoding="utf-8")
+            (draft_dir / "daily-biomed-briefing-2026-12-23-mobile.html").write_text(html_t, encoding="utf-8")
+            res = publish.publish_from_draft(repo, draft_dir, d23, base_ref="main", push=False)
             self.assertEqual(res["mode"], "dry_run")
-            self.assertEqual(set(res["changed_files"]), publish.expected_whitelist(d22))
+            self.assertEqual(set(res["changed_files"]), publish.expected_whitelist(d23))
+            self.assertNotIn("CNAME", res["changed_files"])
+            self.assertNotIn("assets/js/analytics.js", res["changed_files"])
+            self.assertEqual((repo / "CNAME").read_text(encoding="utf-8").strip(), "biomed.junyanwang77.com")
+            self.assertIn("b1dd68a4fa9e4f35a7b70f7e555ec8aa", (repo / "assets" / "js" / "analytics.js").read_text(encoding="utf-8"))
 
-            # 2) Existing archive 2026-12-21 overwrite blocked
-            d21 = dt.date(2026, 12, 21)
-            md21 = run_biomed.render_markdown(b, d21.isoformat(), "window")
-            html21 = run_biomed.render_mobile_html(b, d21.isoformat(), "window")
-            (draft_dir / "daily-biomed-briefing-2026-12-21.md").write_text(md21, encoding="utf-8")
-            (draft_dir / "daily-biomed-briefing-2026-12-21-mobile.html").write_text(html21, encoding="utf-8")
+            # 2) Existing archive 2026-12-22 overwrite blocked
+            d22 = dt.date(2026, 12, 22)
+            md22 = run_biomed.render_markdown(b, d22.isoformat(), "window")
+            html22 = run_biomed.render_mobile_html(b, d22.isoformat(), "window")
+            (draft_dir / "daily-biomed-briefing-2026-12-22.md").write_text(md22, encoding="utf-8")
+            (draft_dir / "daily-biomed-briefing-2026-12-22-mobile.html").write_text(html22, encoding="utf-8")
             with self.assertRaises(RuntimeError) as ctx:
-                publish.publish_from_draft(repo, draft_dir, d21, base_ref="main", push=False)
+                publish.publish_from_draft(repo, draft_dir, d22, base_ref="main", push=False)
             self.assertIn("已存在", str(ctx.exception))
 
             # 3) Date rollback 2026-12-18 blocked
@@ -157,13 +169,13 @@ class TestBiomedPipeline(unittest.TestCase):
             # 4) Empty 0-story blocked
             b_empty = sample_briefing()
             b_empty["stories"] = []
-            d23 = dt.date(2026, 12, 23)
-            md23 = run_biomed.render_markdown(b_empty, d23.isoformat(), "window")
-            html23 = run_biomed.render_mobile_html(b_empty, d23.isoformat(), "window")
-            (draft_dir / "daily-biomed-briefing-2026-12-23.md").write_text(md23, encoding="utf-8")
-            (draft_dir / "daily-biomed-briefing-2026-12-23-mobile.html").write_text(html23, encoding="utf-8")
+            d24 = dt.date(2026, 12, 24)
+            md24 = run_biomed.render_markdown(b_empty, d24.isoformat(), "window")
+            html24 = run_biomed.render_mobile_html(b_empty, d24.isoformat(), "window")
+            (draft_dir / "daily-biomed-briefing-2026-12-24.md").write_text(md24, encoding="utf-8")
+            (draft_dir / "daily-biomed-briefing-2026-12-24-mobile.html").write_text(html24, encoding="utf-8")
             with self.assertRaises(RuntimeError) as ctx3:
-                publish.publish_from_draft(repo, draft_dir, d23, base_ref="main", push=False)
+                publish.publish_from_draft(repo, draft_dir, d24, base_ref="main", push=False)
             self.assertIn("0 条", str(ctx3.exception))
 
 

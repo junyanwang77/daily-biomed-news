@@ -371,9 +371,11 @@ def render_mobile_html(briefing: dict, date_str: str, window_label: str) -> str:
     <div class="disclaimer">
       <p style="margin-bottom:8px">{H.escape(briefing['verification_note'].strip())}</p>
       <p><strong>免责声明：</strong>本早报仅作公开医学科研与新药监管信息的通俗整理，不构成任何医疗诊断、用药指导或投资建议。具体诊疗请务必咨询执业医生。</p>
+      <p style="margin-top:8px"><strong>访问统计：</strong>本站使用 Cloudflare Web Analytics 统计聚合访问量，不设置 Cookie，不追踪个人身份。</p>
     </div>
   </section>
 </div>
+<script type="module" async src="/assets/js/analytics.js"></script>
 </body>
 </html>
 """
