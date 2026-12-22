@@ -89,7 +89,7 @@ class TestBiomedPipeline(unittest.TestCase):
         self.assertNotIn("## 值得持续关注", md)
         self.assertNotIn("值得持续关注", html_t)
         self.assertEqual(html_t.count('src="/assets/js/analytics.js"'), 1)
-        self.assertIn("Cloudflare Web Analytics", html_t)
+        self.assertNotIn("Cloudflare Web Analytics", html_t)
         self.assertEqual(publish.validate_biomed_artifacts(md, html_t, "2026-12-22"), 1)
 
     def test_tracking_ledger_records_and_formats_without_forcing_watchlist(self):
