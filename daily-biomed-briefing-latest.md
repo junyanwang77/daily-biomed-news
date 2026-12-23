@@ -1,109 +1,108 @@
 # 每日新药与医学进展
 
-日期：2026-12-22
-新闻窗口：12月21日 08:50 — 12月22日 08:50（北京时间）
+日期：2026-12-23
+新闻窗口：12月22日 08:50 — 12月23日 08:50（北京时间）
 
 ## 先说结论
 
-- 美国FDA就儿童试验如何借用成人等人群的数据发布指南草案，重点是判断两类人群是否足够可比，以及既有数据应占多大分量。
+- 美国加速批准一次回输的细胞疗法 anito-cel，用于至少接受过三线治疗的特定复发或难治性多发性骨髓瘤成人患者。
 
-- 美国批准静脉维得利珠单抗治疗2岁及以上儿童的中重度活动性溃疡性结肠炎和克罗恩病。中国大陆已有成人用途，同年龄段儿童的这两项用途暂无公开获批信息。
+- 一种会异常破坏红细胞的罕见血液病迎来每月皮下注射新方案。两项Ⅲ期主要指标均达到预设的不劣标准，联合用药组有1例治疗相关的脑膜炎球菌感染死亡。
 
-- 美国受理先天性高胰岛素症候选药达西胰高血糖素的重新申报。一项妇科肿瘤候选药在低剂量组出现两例危及生命的免疫不良事件后停止该适应证开发。
+- 葛兰素史克暂停翰森原研抗癌药在海外5项Ⅲ期试验的新患者招募，复核给药方案和累积安全数据。媒体报道复核涉及致死性脓毒症。
 
 ## 今日最值得关注的 5 项医学进展
 
-### 1. 美国FDA就儿童药物试验如何借用成人数据征求意见
+### 1. 美国加速批准骨髓瘤细胞疗法 anito-cel
 
-- 研发阶段：监管与行业动态 ｜ 疾病领域：儿科药物研发
+- 研发阶段：已获批上市 ｜ 疾病领域：复发或难治性多发性骨髓瘤
 - 核查状态：部分核实 ｜ 可信度：高
-- 来源：[美国FDA · 发布儿童临床试验贝叶斯方法指南草案的公告](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-publishes-draft-guidance-informative-bayesian-methods-pediatric-clinical-trials)、[美国FDA · 儿童临床试验中的信息性贝叶斯方法指南草案](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials)
+- 来源：[美国FDA · Anito-cel 加速批准公告及审评结果](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma)、[吉利德 · ZENDDMYA 获批公告及美国说明书安全信息](https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx)、[OncLive · iMMagine-1 延长随访结果](https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory)
 
-**发生了什么**：美国FDA于12月21日宣布发布儿科试验指南草案，提出在适用时用贝叶斯方法，把成人或其他参考人群的既有证据与新收集的儿童数据合在一起分析。草案讨论如何确定既有数据的权重、需要招募多少儿童，以及如何在试验开始前设定成功标准。
+**发生了什么**：吉利德于美国当地12月22日公布，FDA已于当地12月21日加速批准 anito-cel。这种 CAR-T 疗法将患者自身的免疫细胞改造后一次回输，使其识别骨髓瘤细胞。适用于至少接受过三线治疗的成人，既往治疗须包括蛋白酶体抑制剂、免疫调节药和抗CD38抗体。FDA复核的113名可评估患者中，约95%达到缓解，61%达到完全缓解或更严格的完全缓解标准。达到缓解的患者中，缓解持续时间的中位数为25.6个月。
 
-**风险与证据局限**：既有数据能占多大分量，取决于疾病表现、药物反应和疗效测量是否足够可比。权重过大可能掩盖儿童自身的结果。儿童剂量与安全性仍须按具体药物评估。
+**风险与证据局限**：关键Ⅱ期试验只有一个治疗组，仍需确证研究验证临床获益。美国说明书纳入124人的安全性分析中，18%发生重度或更严重的感染，2人死于真菌感染。另一项纳入117人的延长随访分析记录了3例治疗相关死亡，其中1例死于细胞因子释放综合征，即免疫反应过强引发的全身炎症。两项分析的死亡例数不能相加。说明书另有神经毒性和长期血细胞减少警示。
 
-**离普通人用上还有多远**：草案处于征求意见阶段，涉及今后如何设计儿童试验。当前处方、说明书和医保支付继续按各地现行规定执行。
+**离普通人用上还有多远**：美国患者仍需由具备资质的中心评估，经过细胞采集、制备和回输，并在回输后接受密切监测。中国大陆暂无 anito-cel 用于同一适应证的公开获批信息。
 
-**为什么重要**：儿童罕见病试验往往难以招到足够多的受试者。事先说明哪些既有证据可以借用，有助于把有限的入组名额用于回答儿童剂量和安全性等问题。
+**为什么重要**：多线治疗后病情仍反复或难以控制的患者多了一个选择。后续研究需要回答缓解能维持多久，以及患者是否因此活得更久。
 
-### 2. 美国批准静脉维得利珠单抗治疗两类儿童炎症性肠病
+### 2. 罕见溶血病每月皮下注射方案达到两项Ⅲ期主要终点
 
-- 研发阶段：已获批上市 ｜ 疾病领域：儿童溃疡性结肠炎与克罗恩病
-- 核查状态：部分核实 ｜ 可信度：高
-- 来源：[武田制药 · 美国FDA批准维得利珠单抗静脉制剂用于两类儿童炎症性肠病](https://www.takeda.com/en-us/newsroom/news-releases/2026/entyvio-approved-pediatric-ulcerative-colitis-crohns/)、[武田制药 · 儿童溃疡性结肠炎KEPLER三期试验疗效与安全性结果](https://www.takeda.com/newsroom/newsreleases/2026/entyvio-phase-3-pediatric-data/)、[《柳叶刀·胃肠病学与肝病学》 · VEDOKIDS儿童炎症性肠病前瞻性队列54周随访](https://pubmed.ncbi.nlm.nih.gov/39788134/)、[武田中国 · 维得利珠单抗在中国大陆获批及纳入2020年国家医保目录](https://www.takeda.com.cn/newsroom/2020/innovative-digestive-drugs-reimbursement/)
-
-**发生了什么**：武田公告称，美国FDA批准静脉维得利珠单抗用于2岁及以上儿童的中重度活动性溃疡性结肠炎和克罗恩病。在溃疡性结肠炎三期试验中，初始治疗已有反应并进入两种维持剂量比较的93名患儿里，44名（47.3%）在第54周达到临床缓解，即症状和肠镜表现达到试验规定的缓解标准。克罗恩病试验达到两项共同主要终点，即试验预先设定、都须达标的两项指标，分别是第54周临床缓解和肠镜下炎症改善。公告未披露具体比例。
-
-**风险与证据局限**：47.3%的分母是初始治疗已有反应并进入剂量比较的患儿。儿童克罗恩病试验报告3例急性胰腺炎，其中1例严重。用药还需留意感染和输液反应。获批公告未给出两项试验按组、按阶段统计的严重不良事件比例，全疗程风险仍难以量化。
-
-**离普通人用上还有多远**：中国大陆已有维得利珠单抗静脉制剂的成人用途。美国此次批准的2岁及以上儿童中重度活动性溃疡性结肠炎和克罗恩病两项用途，在中国大陆均暂无公开获批信息。国内处方的获批范围以国家药监局批准的说明书为准。
-
-**为什么重要**：美国患儿多了一项有儿童三期数据支持的治疗选择。对于初始用药后已经改善的溃疡性结肠炎患儿，第54周结果可为后续维持治疗的讨论提供参考。
-
-### 3. 美国受理先天性高胰岛素症候选药达西胰高血糖素重新申报
-
-- 研发阶段：上市审评中 ｜ 疾病领域：先天性高胰岛素症与儿童低血糖
-- 核查状态：部分核实 ｜ 可信度：高
-- 来源：[Zealand Pharma · FDA受理达西胰高血糖素重新提交的上市申请](https://rss.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html)、[《临床内分泌与代谢杂志》 · 达西胰高血糖素用于1岁及以下患儿的随机交叉试验](https://pubmed.ncbi.nlm.nih.gov/39584500/)、[《临床内分泌与代谢杂志》 · 达西胰高血糖素联合标准治疗的随机三期试验](https://pubmed.ncbi.nlm.nih.gov/37930757/)
-
-**发生了什么**：Zealand Pharma称，美国FDA已受理该药重新提交的上市申请，拟用于预防和治疗先天性高胰岛素症患儿的低血糖。这种病会让胰岛素分泌过多，导致血糖反复过低。一项试验让12名婴儿各接受药物和安慰剂48小时，两个阶段的平均静脉补糖速率分别为每公斤每分钟4.3和9.5毫克，达到试验预先设定的主要目标。
-
-**风险与证据局限**：另一项32人的随机试验以家庭指尖血糖记录的每周低血糖次数为主要指标，结果未达预设目标。加药组皮肤和胃肠道不良事件更多。婴儿试验人数少、对照时间短，长期疗效和持续泵输的安全性仍待明确。
-
-**离普通人用上还有多远**：本次申请仍在美国审评，公司预计FDA将于2027年第二季度末作出决定。中国大陆暂无该药用于儿童先天性高胰岛素症的公开获批信息。
-
-**为什么重要**：部分婴儿需要持续静脉补糖来维持血糖。短期减少补糖需求有住院照护价值，回家后能否减少低血糖发作仍是许多家庭关心的问题。
-
-### 4. 出现危及生命的免疫不良事件后，lorigerlimab停止妇科透明细胞癌开发
-
-- 研发阶段：I/II期临床 ｜ 疾病领域：晚期妇科透明细胞癌
+- 研发阶段：III期临床 ｜ 疾病领域：阵发性睡眠性血红蛋白尿症
 - 核查状态：部分核实 ｜ 可信度：中
-- 来源：[MacroGenics · 终止lorigerlimab用于妇科透明细胞癌的开发公告](https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html)、[MacroGenics · LINNET二期研究此前公布的疗效和安全性数据](https://macrogenicsinc.gcs-web.com/news-releases/news-release-details/macrogenics-announces-positive-interim-phase-2-linnet-results)
+- 来源：[再生元 · ACCESS-1 Ⅲ期试验关键队列结果](https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-w.html)
 
-**发生了什么**：MacroGenics宣布停止开发lorigerlimab用于晚期妇科透明细胞癌。二期试验较低剂量组有17人接受治疗，报告2例4级免疫介导不良事件，即与免疫反应有关、危及生命的不良事件。美国FDA随后实施部分临床暂停，新患者停止入组，已入组患者可以继续治疗。
+**发生了什么**：阵发性睡眠性血红蛋白尿症（PNH）会因免疫系统异常破坏红细胞而引起贫血，也可能导致血栓。在 ACCESS-1 Ⅲ期试验的关键队列中，cemdisiran 联合 pozelimab 与依库珠单抗各比较77人。两组无需输血的比例分别为74.0%和59.7%，红细胞破坏得到充分控制的比例分别为90.0%和84.7%。两项主要指标均达到不劣标准，即试验可以排除联合方案的疗效差到超过预设限度。
 
-**风险与证据局限**：较高剂量透明细胞癌组有4/16名可评估患者出现经确认的肿瘤缩小。较高剂量的两个妇科肿瘤队列共41人，49%发生3级或以上治疗相关不良事件。耐铂卵巢癌队列报告1例治疗相关死亡。试验没有对照组，较低剂量组的完整疗效和安全性数据尚未公布。
+**风险与证据局限**：现有结果不足以确认联合方案疗效更优。联合组和依库珠单抗组的严重不良事件发生率分别为11.7%和11.8%，严重感染率为6.5%和1.3%。联合组有1例治疗相关的脑膜炎球菌感染死亡，完整结果仍待公布。
 
-**离普通人用上还有多远**：该药仍是二期候选药。公司计划结束研究，并逐一评估仍在治疗的受试者。中国大陆暂无该药获批或常规用药渠道。
+**离普通人用上还有多远**：企业计划2027年在美国申报。中国大陆暂无该联合方案用于PNH的公开获批信息。能否居家注射、如何预防感染以及医保覆盖范围，仍待后续安排。
 
-**为什么重要**：早期观察到的肿瘤缩小只是继续研究的部分依据。即使调低剂量，严重免疫反应仍可能改变研发判断，也会影响已入组患者的后续治疗安排。
+**为什么重要**：如果获批，每月皮下注射有望减少部分患者往返医院输液的负担。能否做好感染预防并在症状出现时及时就医，也会影响治疗选择。
 
-### 5. 百奥泰骨质疏松候选药BAT7112获准在中国开展临床试验
+### 3. 葛兰素史克暂停翰森原研抗癌药海外试验招募
 
-- 研发阶段：监管与行业动态 ｜ 疾病领域：骨质疏松
+- 研发阶段：III期临床 ｜ 疾病领域：卵巢癌与子宫内膜癌
 - 核查状态：部分核实 ｜ 可信度：中
-- 来源：[百奥泰公告，经中财网刊载 · 关于注射用BAT7112获得药物临床试验批准通知书的公告](https://stock.cfi.cn/p20261221002544.html)
+- 来源：[BioSpace · 葛兰素史克确认暂停招募并复核临床安全性](https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review)、[葛兰素史克 · BEHOLD-1 铂耐药卵巢癌队列疗效与安全性](https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-data-for-mo-rez-in-platinum-resistant-ovarian-cancer/?linkId=100000444633553)、[翰森制药 · HS-20089 的中国临床进度及海外授权范围](https://www.hansoh.cn/news/news-detail-513927.htm)、[葛兰素史克试验登记 · BEHOLD-1 试验登记及招募状态](https://www.gsk-studyregister.com/trials/222730)
 
-**发生了什么**：百奥泰披露，国家药监局同意注射用BAT7112开展骨质疏松临床试验。它是一种双特异抗体，即一种可识别两个靶点的抗体，设计目标是同时减慢骨流失和促进新骨形成。人体疗效数据尚未公布。
+**发生了什么**：葛兰素史克向 BioSpace 确认，已暂停 mocertatug rezetecan 在5项卵巢癌和子宫内膜癌Ⅲ期试验中的新患者招募，并结合累积安全数据和监管反馈复核给药方案。该药由翰森研发，利用抗体把抗癌药物带向表达 B7-H4 蛋白的细胞。在较早的一项研究中，接受选定Ⅲ期剂量的45名铂耐药卵巢癌患者中，28人的肿瘤缩小达到试验规定的缓解标准，缓解持续时间中位数为12.2个月。
 
-**风险与证据局限**：两种作用能否在人体内兼顾，仍待临床验证。公告未披露人体安全性、骨密度变化或骨折数据。
+**风险与证据局限**：早期研究中，该剂量组45人有32人出现重度或更严重的治疗相关不良事件，主要涉及血液系统。BioSpace 报道称，复核涉及致死性脓毒症，即感染引起的危及生命的器官功能障碍。各试验的相关病例数、完整安全数据及用药与死亡的因果关系仍待确认。
 
-**离普通人用上还有多远**：中国大陆已发出临床试验许可。患者能否参加仍取决于试验启动和入组条件，常规处方及医保支付尚无时间表。
+**离普通人用上还有多远**：该药仍处临床研究阶段。葛兰素史克的许可范围不含中国大陆、港澳和台湾。翰森已在中国开展铂耐药卵巢癌Ⅲ期研究，招募及随访安排以研究中心公告为准。
 
-**为什么重要**：骨密度变化可帮助判断药物是否产生预期作用。对患者而言，更直接的获益是少发生因骨骼脆弱而导致的骨折。
+**为什么重要**：铂耐药卵巢癌的治疗选择有限。后续评估需要把肿瘤缓解的幅度和持续时间，与不同剂量下的严重感染风险一起看。
+
+### 4. Anifrolumab 治疗皮肤型红斑狼疮的Ⅲ期试验达标
+
+- 研发阶段：III期临床 ｜ 疾病领域：慢性和亚急性皮肤型红斑狼疮
+- 核查状态：部分核实 ｜ 可信度：中
+- 来源：[阿斯利康 · LAVENDER Ⅲ期试验主要及关键次要终点结果](https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html)、[阿斯利康临床试验登记 · LAVENDER 试验设计与适用人群](https://www.astrazenecaclinicaltrials.com/study/D346BC00001/)
+
+**发生了什么**：阿斯利康公布 LAVENDER Ⅲ期试验的初步核心结果。研究将现有治疗控制不佳或不能耐受的成人随机分到皮下注射 anifrolumab（Saphnelo）组或安慰剂组，患者和研究人员均不知道分组。到第24周，用药组有更多患者达到主要指标，即衡量红斑、鳞屑等皮肤表现的活动评分下降至少70%。企业称关键次要指标也达标，各组实际达标人数和比例仍待公布。
+
+**风险与证据局限**：企业称安全性与该药用于系统性红斑狼疮时的已知表现一致。两组全程严重不良事件和死亡数据仍待公布，能否减少长期瘢痕、脱发或复发也有待研究。
+
+**离普通人用上还有多远**：皮肤型红斑狼疮这一用法仍处Ⅲ期，中国大陆暂无该药用于这一适应证的公开获批信息。
+
+**为什么重要**：皮肤型红斑狼疮可以单独发生，长期病变可能留下瘢痕或造成永久脱发。各组达标比例和长期随访将帮助患者了解改善的机会及持续时间。
+
+### 5. 阿斯利康终止抗癌候选药 volrustomig 开发
+
+- 研发阶段：III期临床 ｜ 疾病领域：头颈部鳞癌、宫颈癌和胸膜间皮瘤
+- 核查状态：部分核实 ｜ 可信度：高
+- 来源：[阿斯利康向美国证交会提交的公告 · Volrustomig 临床开发项目更新](https://www.sec.gov/Archives/edgar/data/901832/000165495426010717/a2171i.htm)
+
+**发生了什么**：阿斯利康宣布终止 volrustomig 临床开发。这款候选药同时阻断PD-1和CTLA-4，两者都参与抑制免疫细胞的活动。公司称，决定依据整个项目的数据，包括局部晚期头颈部鳞癌Ⅲ期试验的一项预设中期分析，用于判断继续试验还有多大可能达到目标。项目也包含宫颈癌和胸膜间皮瘤Ⅲ期试验。
+
+**风险与证据局限**：公告尚未公布各组疗效、全程严重不良事件或死亡数据。各癌种的疗效和风险仍需等待各自试验的正式结果。
+
+**离普通人用上还有多远**：公司将与研究者协调已入组患者的照护及后续随访。中国大陆暂无该药公开获批信息，参与者的后续安排以所在研究中心通知为准。
+
+**为什么重要**：各癌种的完整结果有助于判断同时阻断两个免疫靶点的方案在哪些治疗组合中仍值得研究，也能为今后设计试验提供依据。
 
 ## 主编观察
 
-今天几条进展串起了一个问题：手里的证据足以做哪一步决定？成人数据可以帮助设计儿童试验，孩子自己的数据仍关系到剂量和安全性。婴儿少补一些糖，可能让住院照护更容易，家长还想知道回家后低血糖会不会少发作。肿瘤缩小可以支持继续研究，低剂量组出现危及生命的反应则改变了继续开发的判断。从获准试验到获批用药，每一步都要靠能回答当下问题的证据，患者才能知道这项进展离自己的治疗还有多远。
+一次回输和每月皮下注射，可能让患者少跑几趟医院，但患者还要知道，这些时间会不会花在等待制备、感染预防、复查或紧急就医上。骨髓瘤患者面对的是缓解能持续多久，罕见溶血病患者面对的是疗效能否维持、严重感染有多常见。肿瘤试验暂停招募或终止开发时，完整披露同样重要，尤其是哪些剂量下发生了严重事件、已入组患者接下来如何接受照护。这些细节决定治疗选择能否真正落到患者的生活里。
 
 ## 来源链接
 
-1. [美国FDA · 发布儿童临床试验贝叶斯方法指南草案的公告](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-publishes-draft-guidance-informative-bayesian-methods-pediatric-clinical-trials)
-2. [美国FDA · 儿童临床试验中的信息性贝叶斯方法指南草案](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials)
-3. [武田制药 · 美国FDA批准维得利珠单抗静脉制剂用于两类儿童炎症性肠病](https://www.takeda.com/en-us/newsroom/news-releases/2026/entyvio-approved-pediatric-ulcerative-colitis-crohns/)
-4. [武田制药 · 儿童溃疡性结肠炎KEPLER三期试验疗效与安全性结果](https://www.takeda.com/newsroom/newsreleases/2026/entyvio-phase-3-pediatric-data/)
-5. [《柳叶刀·胃肠病学与肝病学》 · VEDOKIDS儿童炎症性肠病前瞻性队列54周随访](https://pubmed.ncbi.nlm.nih.gov/39788134/)
-6. [武田中国 · 维得利珠单抗在中国大陆获批及纳入2020年国家医保目录](https://www.takeda.com.cn/newsroom/2020/innovative-digestive-drugs-reimbursement/)
-7. [Zealand Pharma · FDA受理达西胰高血糖素重新提交的上市申请](https://rss.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html)
-8. [《临床内分泌与代谢杂志》 · 达西胰高血糖素用于1岁及以下患儿的随机交叉试验](https://pubmed.ncbi.nlm.nih.gov/39584500/)
-9. [《临床内分泌与代谢杂志》 · 达西胰高血糖素联合标准治疗的随机三期试验](https://pubmed.ncbi.nlm.nih.gov/37930757/)
-10. [MacroGenics · 终止lorigerlimab用于妇科透明细胞癌的开发公告](https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html)
-11. [MacroGenics · LINNET二期研究此前公布的疗效和安全性数据](https://macrogenicsinc.gcs-web.com/news-releases/news-release-details/macrogenics-announces-positive-interim-phase-2-linnet-results)
-12. [百奥泰公告，经中财网刊载 · 关于注射用BAT7112获得药物临床试验批准通知书的公告](https://stock.cfi.cn/p20261221002544.html)
+1. [美国FDA · Anito-cel 加速批准公告及审评结果](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma)
+2. [吉利德 · ZENDDMYA 获批公告及美国说明书安全信息](https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx)
+3. [OncLive · iMMagine-1 延长随访结果](https://www.onclive.com/view/longer-immagine-1-follow-up-shows-deep-durable-responses-with-anito-cel-in-relapsed-refractory)
+4. [再生元 · ACCESS-1 Ⅲ期试验关键队列结果](https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-w.html)
+5. [BioSpace · 葛兰素史克确认暂停招募并复核临床安全性](https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review)
+6. [葛兰素史克 · BEHOLD-1 铂耐药卵巢癌队列疗效与安全性](https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-data-for-mo-rez-in-platinum-resistant-ovarian-cancer/?linkId=100000444633553)
+7. [翰森制药 · HS-20089 的中国临床进度及海外授权范围](https://www.hansoh.cn/news/news-detail-513927.htm)
+8. [葛兰素史克试验登记 · BEHOLD-1 试验登记及招募状态](https://www.gsk-studyregister.com/trials/222730)
+9. [阿斯利康 · LAVENDER Ⅲ期试验主要及关键次要终点结果](https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html)
+10. [阿斯利康临床试验登记 · LAVENDER 试验设计与适用人群](https://www.astrazenecaclinicaltrials.com/study/D346BC00001/)
+11. [阿斯利康向美国证交会提交的公告 · Volrustomig 临床开发项目更新](https://www.sec.gov/Archives/edgar/data/901832/000165495426010717/a2171i.htm)
 
 ## 核查与免责说明
 
-报道窗口为北京时间2026年12月21日08:50至22日08:50。仅标注发布日期的来源无法确认具体发布时间。较早的论文和试验公告用于补充疗效及安全性背景。
+选题窗口为北京时间2026年12月22日08:50至23日08:50。监管决定与企业公告按各自当地日期列示，五条消息的首发时刻均未确认到分钟。骨髓瘤疗效采用FDA审评口径，延长随访安全性来自公开会议报道。
 
 > 免责声明：本早报仅作公开医学科研与新药监管信息的通俗整理，不构成任何医疗诊断、用药指导或投资建议。具体诊疗请务必咨询执业医生。
