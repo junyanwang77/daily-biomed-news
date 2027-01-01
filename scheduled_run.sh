@@ -73,7 +73,7 @@ notify() {
 
   if [[ "${DRY_RUN}" -eq 0 ]]; then
     echo "[OK] ${DATE_STR} 全自动发布完成。"
-    notify "每日新药与医学进展" "${DATE_STR} 已全自动发布至试刊页面"
+    notify "每日新药与医学进展" "${DATE_STR} 已全自动发布"
   else
     echo "[OK] ${DATE_STR} dry-run 全链路验证完成（未推送）。"
   fi

@@ -339,7 +339,7 @@ def render_mobile_html(briefing: dict, date_str: str, window_label: str) -> str:
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Daily Biomed Briefing · 试刊中</div>
+    <div class="eyebrow">Daily Biomed Briefing</div>
     <h1>每日新药与医学进展</h1>
     <div class="sub">{H.escape(date_str)} · 新闻窗口：{H.escape(window_label)}</div>
   </header>

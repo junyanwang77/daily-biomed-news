@@ -1,6 +1,6 @@
 # 每日新药与医学进展（Daily Biomed Briefing）
 
-个人网站「小院」（[junyanwang77.com](https://junyanwang77.com)）的第三件作品（**试刊中**）：追踪全球重要医学研究、新药研发与治疗进展，用普通人能够理解的语言，呈现科学证据、治疗希望与现实局限。
+个人网站「小院」（[junyanwang77.com](https://junyanwang77.com)）的第三件作品：追踪全球重要医学研究、新药研发与治疗进展，用普通人能够理解的语言，呈现科学证据、治疗希望与现实局限。
 
 - **线上阅读**：[biomed.junyanwang77.com](https://biomed.junyanwang77.com/)（原 `junyanwang77.github.io/daily-biomed-news/` 自动 301 跳转）
 - **更新节奏**：周一至周五工作日自动更新（周一覆盖周末 72 小时进展）
